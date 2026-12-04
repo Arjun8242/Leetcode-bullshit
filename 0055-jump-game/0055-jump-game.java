@@ -1,23 +1,16 @@
 class Solution {
     public boolean canJump(int[] nums) {
         int n=nums.length;
-        int[] dp=new int[n+1];
-        Arrays.fill(dp,-1);
-        return maxjump(nums,0,dp,n);
-        
-    }
-    boolean maxjump(int[] nums, int index,int[] dp,int n){
-        if(index>=n-1)return true;
-        if(dp[index]!=-1)return dp[index]==0?false:true;
+        int maxreach=0;
 
-        for(int i=1;i<=nums[index];i++){
-            if(maxjump(nums,index+i,dp,n)==true)
-            {
-                dp[index]=1;
-                return true;
-            }
+        for(int i=0;i<n;i++){
+
+            //if curr position is unreachable
+            if(i>maxreach) return false;
+            maxreach=Math.max(maxreach, i+nums[i]);//check your maxjump length
+
         }
-        dp[index]=0;
-        return false;
+
+        return maxreach>=n-1;
     }
 }
