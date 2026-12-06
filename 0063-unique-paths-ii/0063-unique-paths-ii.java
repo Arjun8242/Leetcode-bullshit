@@ -1,38 +1,32 @@
 class Solution {
-    public int uniquePathsWithObstacles(int[][] obstacleGrid) {
-        int m=obstacleGrid.length;
-        int n=obstacleGrid[0].length;
-        int[][] dp=new int[m][n];
-        
-        // If starting or ending cell has obstacle
-        if (obstacleGrid[0][0] == 1 || obstacleGrid[m-1][n-1] == 1)
-            return 0;
+    public int uniquePathsWithObstacles(int[][] grid) {
+        int m=grid.length;
+        int n=grid[0].length;
 
-        for(int i=0;i<m;i++){
-            if (obstacleGrid[i][0] == 1) break;/*If an obstacle exists in that row or column, all cells after it should be 0,
-because the robot can’t pass through that obstacle.*/
-            dp[i][0]=1;
-        }
+        int[][] dp=new int[m+1][n+1];
 
-        for(int j=0;j<n;j++){
-              if (obstacleGrid[0][j] == 1) break;/*If an obstacle exists in that row or column, all cells after it should be 0,
-because the robot can’t pass through that obstacle.*/
-                dp[0][j]=1;
-        }
-        for(int i=1;i<m;i++){
-            for(int j=1;j<n;j++){
-                if (obstacleGrid[i][j] == 1) {
-                    dp[i][j] = 0; 
+        // if(grid[m-1][n-1]==1) return 0;
+
+        dp[m-1][n-1]=1;
+
+        for(int i=m-1;i>=0;i--){
+            for(int j=n-1;j>=0;j--){
+
+                if(grid[i][j]==1){
+                    dp[i][j]=0;
+                    continue;
                 }
-                else{
-                int down=dp[i-1][j];
-                int right=dp[i][j-1];
+
+                if(i==m-1 && j==n-1) continue;
+
+                int down=dp[i+1][j];
+
+                int right=dp[i][j+1];
+
                 dp[i][j]=down+right;
-
-                }
             }
         }
-        return dp[m-1][n-1];        
-        
+
+        return dp[0][0];
     }
 }
