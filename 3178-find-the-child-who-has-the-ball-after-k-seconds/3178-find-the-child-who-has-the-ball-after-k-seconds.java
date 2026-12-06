@@ -10,5 +10,12 @@ class Solution {
         }
 
         return pos;
+
+        // int cycle=2*(n-1);
+        // int pos=k%cycle;
+
+        // if(pos<=n-1) return pos;
+
+        // return cycle-pos;
     }
 }
