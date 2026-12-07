@@ -621,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0268-missing-number) |
 | [0368-largest-divisible-subset](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0368-largest-divisible-subset) |
 | [0371-sum-of-two-integers](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0371-sum-of-two-integers) |
+| [0412-fizz-buzz](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0412-fizz-buzz) |
 | [0486-predict-the-winner](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0628-maximum-product-of-three-numbers) |
 | [0679-24-game](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0679-24-game) |
@@ -825,6 +826,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0301-remove-invalid-parentheses) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0402-remove-k-digits](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0402-remove-k-digits) |
+| [0412-fizz-buzz](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0424-longest-repeating-character-replacement) |
 | [0516-longest-palindromic-subsequence](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0516-longest-palindromic-subsequence) |
 | [0567-permutation-in-string](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0567-permutation-in-string) |
@@ -1006,6 +1008,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0258-add-digits) |
+| [0412-fizz-buzz](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0412-fizz-buzz) |
 | [0657-robot-return-to-origin](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0657-robot-return-to-origin) |
 | [0682-baseball-game](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Arjun8242/leetcode-progress-tracker/tree/master/0735-asteroid-collision) |
